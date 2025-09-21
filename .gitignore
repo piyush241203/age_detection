@@ -1,0 +1,31 @@
+```gitignore
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints
+
+# Virtual env
+env/
+venv/
+ENV/
+*.venv/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Models / Checkpoints
+*.h5
+*.keras
+*.pb
+*.onnx
+*.ckpt
+*.weights
+
+# Logs
+*.log
+logs/
