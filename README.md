@@ -23,7 +23,7 @@
 
 | Local Image Prediction | Real-Time Webcam |
 |------------------------|------------------|
-| ![Image Demo](./ss/Screenshot1.png) | ![Realtime Demo](./ss/Screenshot2.png) |
+| ![Image Demo](./Screenshot1.png) | ![Realtime Demo](./Screenshot2.png) |
 
 ---
 
@@ -44,8 +44,8 @@ Copy code
 
 1️⃣ **Clone Repository**
 ```bash
-git clone https://github.com/your-username/Age-Prediction.git
-cd Age-Prediction
+git clone https://github.com/piyush241203/age_detection.git
+cd age_detection
 2️⃣ Create Virtual Environment (Recommended)
 
 bash
